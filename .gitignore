@@ -1,0 +1,26 @@
+# Virtual environment
+venv/
+
+# Model weights
+*.pt
+
+# Cache and compiled files
+__pycache__/
+*.pyc
+*.pyo
+
+# IDE / Editor settings
+.vscode/
+.idea/
+
+# Media files
+*.mp4
+*.avi
+*.mov
+*.mkv
+frame.jpg
+output/
+
+# OS-specific files
+.DS_Store
+Thumbs.db
